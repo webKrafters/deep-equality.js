@@ -162,7 +162,7 @@ areEqual(
 
 <h1 id="customeq"><code>EqualCustomizer</code></h1>
 
-### Callback Signature
+### Callback Signature:
 
 ```ts
 type EqualCustomizer = (
@@ -175,7 +175,7 @@ type EqualCustomizer = (
 ) => boolean | undefined;
 ```
 
-### Parameters
+### Parameters:
 
 <table>
 	<thead>
