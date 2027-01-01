@@ -109,31 +109,31 @@ import areEqual from '@webkrafters/deep-equality';
 const sym = Symbol( 'meta' );
 
 const compared = {
-	user: {
-		id: 1,
-		roles: new Set([ 'admin', {
-			scope: 'billing'
-		}])
-	},
-	createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
-	bytes: new Uint8Array([ 1, 2, 3, 4 ]),
-	[ sym ]: {
-		active: true
-	}
+    user: {
+        id: 1,
+        roles: new Set([ 'admin', {
+            scope: 'billing'
+        }])
+    },
+    createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
+    bytes: new Uint8Array([ 1, 2, 3, 4 ]),
+    [ sym ]: {
+        active: true
+    }
 };
 
 const comparand = {
-	user: {
-		id: 1,
-		roles: new Set([{
-			scope: 'billing'
-		}, 'admin' ])
-	},
-	createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
-	bytes: new Uint8Array([ 1, 2, 3, 4 ]),
-	[ sym ]: {
-		active: true
-	}
+    user: {
+        id: 1,
+        roles: new Set([{
+            scope: 'billing'
+        }, 'admin' ])
+    },
+    createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
+    bytes: new Uint8Array([ 1, 2, 3, 4 ]),
+    [ sym ]: {
+        active: true
+    }
 };
 
 areEqual( compared, comparand );
@@ -141,14 +141,16 @@ areEqual( compared, comparand );
 ```
 
 <h2 id="customizer">
-	2. Custom Comparison Rule <code>(EqualCustomizer)</code>
+	2. Custom Comparison Rule (<a href="#customeq"><code>EqualCustomizer</code></a>)
 </h2>
 
 ```ts
-import areEqual, { type EqualCustomizer } from '@webkrafters/deep-equality';
+import areEqual, {
+    type EqualCustomizer
+} from '@webkrafters/deep-equality';
 
 const ignoreTimestamps : EqualCustomizer = ( a, b, key ) => 
-	key === 'updatedAt' ? true : undefined;
+    key === 'updatedAt' ? true : undefined;
 
 areEqual(
     { name: 'Ada', updatedAt: 1000 },
@@ -158,18 +160,18 @@ areEqual(
 
 ```
 
-## `EqualCustomizer`
+<h1 id="customeq"><code>EqualCustomizer</code></h1>
 
 ### Callback Signature
 
 ```ts
 type EqualCustomizer = (
-	aValue: any,
-	bValue: any,
-	key: PropertyKey,
-	aParent: any,
-	bParent: any,
-	stack: WeakMap<object, object>
+    aValue: any,
+    bValue: any,
+    key: PropertyKey,
+    aParent: any,
+    bParent: any,
+    stack: WeakMap<object, object>
 ) => boolean | undefined;
 ```
 
@@ -226,7 +228,7 @@ type EqualCustomizer = (
 </table>
 	
 ### Return Value:
-<b><code>boolean</code></b> preempts & overrides equality for the current pair.\
+<b><code>boolean</code></b> preempts & overrides equality for the current pair.<br />
 <b><code>undefined</code></b> to delegate to <code>areEqual</code>'s built-in comparison.
 
 ---
