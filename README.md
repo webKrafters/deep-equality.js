@@ -89,9 +89,9 @@ areEqual( compared, comparand, customizer );
 				<i>[optional]</i>
 			</td>
 			<td>
-				Optional callback <code>(objValue, othValue, key, object, other, stack) =&gt; boolean | undefined</code> returning a boolean result or <code>undefined</code> to fall back to default deep comparison.
+				Optional callback returning a boolean result or <code>undefined</code> to fall back to default deep comparison.
 			</td>
-			<td><code>EqualCustomizer</code></td>
+			<td><a href="#customeq"><code>EqualCustomizer</code></a></td>
 			<td><code>undefined</code></td>
 		</tr>
 	</tbody>
@@ -156,13 +156,13 @@ areEqual(
     { name: 'Ada', updatedAt: 1000 },
     { name: 'Ada', updatedAt: 2000 },
     ignoreTimestamps
-); // => true
-
+);
+// => true
 ```
 
 <h1 id="customeq"><code>EqualCustomizer</code></h1>
 
-### Callback Signature
+### Callback Signature:
 
 ```ts
 type EqualCustomizer = (
@@ -175,7 +175,7 @@ type EqualCustomizer = (
 ) => boolean | undefined;
 ```
 
-### Parameters
+### Parameters:
 
 <table>
 	<thead>
