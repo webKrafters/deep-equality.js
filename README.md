@@ -18,7 +18,7 @@
 	<a href="https://www.npmjs.com/package/@webKrafters/deep-equality">
 		<img alt="Downloads" src="https://img.shields.io/npm/dt/@webkrafters/deep-equality.svg">
 	</a>
-	<img alt="GitHub package.json version" src="https://img.shields.io/github/package-json/v/webKrafters/deep-equality.js">
+	<img alt="GitHub package.json version" src="https://img.shields.io/github/package-json/v/webKrafters/deep-equality.js?color=blue">
 </p>
 
 <ul>
