@@ -164,12 +164,12 @@ areEqual(
 
 ```ts
 type EqualCustomizer = (
-	aValue: any,
-	bValue: any,
-	key: PropertyKey,
-	aParent: any,
-	bParent: any,
-	stack: WeakMap<object, object>
+    aValue: any,
+    bValue: any,
+    key: PropertyKey,
+    aParent: any,
+    bParent: any,
+    stack: WeakMap<object, object>
 ) => boolean | undefined;
 ```
 
