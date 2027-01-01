@@ -156,8 +156,8 @@ areEqual(
     { name: 'Ada', updatedAt: 1000 },
     { name: 'Ada', updatedAt: 2000 },
     ignoreTimestamps
-); // => true
-
+);
+// => true
 ```
 
 <h1 id="customeq"><code>EqualCustomizer</code></h1>
