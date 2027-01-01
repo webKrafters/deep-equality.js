@@ -89,9 +89,9 @@ areEqual( compared, comparand, customizer );
 				<i>[optional]</i>
 			</td>
 			<td>
-				Optional callback <code>(objValue, othValue, key, object, other, stack) =&gt; boolean | undefined</code> returning a boolean result or <code>undefined</code> to fall back to default deep comparison.
+				Optional callback returning a boolean result or <code>undefined</code> to fall back to default deep comparison.
 			</td>
-			<td><code>EqualCustomizer</code></td>
+			<td><a href="#customeq"><code>EqualCustomizer</code></a></td>
 			<td><code>undefined</code></td>
 		</tr>
 	</tbody>
