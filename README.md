@@ -126,7 +126,7 @@ const comparand = {
     user: {
     	id: 1,
     	roles: new Set([{
-    		scope: 'billing'
+            scope: 'billing'
     	}, 'admin' ])
     },
     createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
