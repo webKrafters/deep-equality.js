@@ -109,31 +109,31 @@ import areEqual from '@webkrafters/deep-equality';
 const sym = Symbol( 'meta' );
 
 const compared = {
-	user: {
-		id: 1,
-		roles: new Set([ 'admin', {
-			scope: 'billing'
-		}])
-	},
-	createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
-	bytes: new Uint8Array([ 1, 2, 3, 4 ]),
-	[ sym ]: {
-		active: true
-	}
+    user: {
+        id: 1,
+        roles: new Set([ 'admin', {
+            scope: 'billing'
+        }])
+    },
+    createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
+    bytes: new Uint8Array([ 1, 2, 3, 4 ]),
+    [ sym ]: {
+        active: true
+    }
 };
 
 const comparand = {
-	user: {
-		id: 1,
-		roles: new Set([{
-			scope: 'billing'
-		}, 'admin' ])
-	},
-	createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
-	bytes: new Uint8Array([ 1, 2, 3, 4 ]),
-	[ sym ]: {
-		active: true
-	}
+    user: {
+    	id: 1,
+    	roles: new Set([{
+    		scope: 'billing'
+    	}, 'admin' ])
+    },
+    createdAt: new Date( '2026-01-01T00:00:00.000Z' ),
+    bytes: new Uint8Array([ 1, 2, 3, 4 ]),
+    [ sym ]: {
+    	active: true
+    }
 };
 
 areEqual( compared, comparand );
