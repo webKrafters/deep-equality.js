@@ -1,0 +1,18 @@
+name: NPM Publish CI
+
+on:
+  workflow_dispatch:
+  release:
+    types: [ published ]
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  release:
+    uses: webkrafters/.github/.github/workflows/reusable-release.yml@master
+    with:
+      is-prerelease: ${{ github.event.release.prerelease == true }}
+    secrets:
+      BADGE_APP_PRIVATE_KEY: ${{ secrets.BADGE_APP_PRIVATE_KEY }}
