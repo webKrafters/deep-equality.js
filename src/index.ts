@@ -213,9 +213,7 @@ function trackCycle(
 		seen.set( a, b );
 		return seen;
 	}
-	if( depth < CYCLE_DEPTH_THRESHOLD ) {
-		return undefined;
-	}
+	if( depth < CYCLE_DEPTH_THRESHOLD ) { return undefined }
 	const map = new WeakMap<object, object>();
 	map.set( a, b );
 	return map;
